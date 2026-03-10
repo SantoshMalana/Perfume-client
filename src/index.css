@@ -71,17 +71,17 @@ img {
 /* ─── HEADER ────────────────────────── */
 .hdr {
   position: fixed;
-  top: 40px;
+  top: 0;
   left: 0;
   width: 100%;
   z-index: 100;
-  transition: background 0.4s ease, box-shadow 0.4s ease, top 0.4s ease
+  background: var(--w);
+  border-bottom: 1px solid var(--bd);
+  transition: box-shadow 0.4s ease
 }
 
 .hdr.up {
-  background: var(--w);
   box-shadow: 0 1px 15px rgba(0, 0, 0, 0.05);
-  top: 0
 }
 
 .hdr-row {
@@ -473,6 +473,8 @@ img {
   border: 1px solid var(--bd);
   overflow: hidden;
   transition: box-shadow .4s ease, transform .4s ease;
+  display: flex;
+  flex-direction: column;
 }
 
 .pc:nth-child(4n) {
@@ -554,7 +556,10 @@ img {
 }
 
 .pb {
-  padding: 18px 18px 24px
+  flex: 1;
+  display: flex;
+  flex-direction: column;
+  padding: 18px 18px 24px;
 }
 
 .pn {
@@ -570,19 +575,21 @@ img {
   font-size: 12px;
   color: var(--mu);
   line-height: 1.65;
-  margin-bottom: 11px
+  margin-bottom: 11px;
 }
 
 .ps {
   font-size: 11.5px;
   color: var(--mu);
-  margin-bottom: 4px
+  margin-bottom: 4px;
+  margin-top: auto;
 }
 
 .pp {
   font-size: 13px;
   font-weight: 400;
-  color: var(--tx)
+  color: var(--tx);
+  margin-bottom: 14px;
 }
 
 .btn-add {
@@ -593,7 +600,8 @@ img {
   text-transform: uppercase;
   letter-spacing: 0.1em;
   transition: all 0.4s ease;
-  background: transparent
+  background: transparent;
+  margin-top: auto;
 }
 
 .btn-add:hover {

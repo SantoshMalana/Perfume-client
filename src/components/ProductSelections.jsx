@@ -5,14 +5,14 @@ function ProductSelections({ onAddToCart }) {
 
     const products = {
         p0: [
-            { id: 's1', name: 'Heritage — Eau de toilette', desc: 'A tribute to the moment before a dazzling Mumbai evening.', size: '100ml', price: 14500, img: '/haleem_perfume.png', badge: 'NEW' },
-            { id: 's2', name: 'Heritage — Eau de parfum', desc: 'A beloved woody floral lifted by vibrant juniper and hints of tobacco smoke.', size: '75ml · +1 model', price: 17500, img: '/haleem_perfume.png', badge: 'BEST-SELLER', outlineBadge: true },
+            { id: 's1', name: 'Heritage — Eau de toilette', desc: 'A tribute to the moment before a dazzling Mumbai evening.', size: '100ml', price: 14500, img: '/user_perfume_1.png', badge: 'NEW' },
+            { id: 's2', name: 'Heritage — Eau de parfum', desc: 'A beloved woody floral lifted by vibrant juniper and hints of tobacco smoke.', size: '75ml · +1 model', price: 17500, img: '/user_perfume_2.png', badge: 'BEST-SELLER', outlineBadge: true },
             { id: 's3', name: 'Heritage — Hair mist', desc: 'The spirit of royal India captured in an elegant hair mist.', size: '30ml', price: 5800, img: '/haleem_perfume.png', badge: 'NEW' },
             { id: 's4', name: 'Heritage — Refillable Solid Perfume', desc: 'An iconically scented balm evoking the palaces of another era.', size: '3g', price: 5500, img: '/haleem_perfume.png' }
         ],
         p1: [
-            { id: 'f1', name: 'Royal Rose — Eau de parfum', desc: 'Black currants and majestic Indian roses — the most iconic Haleem fragrance.', size: '75ml', price: 16500, img: '/haleem_perfume.png' },
-            { id: 'f2', name: 'Fig Grove — Eau de parfum', desc: 'An ancient Indian fig tree in full bloom — from root to leaf.', size: '75ml', price: 15800, img: '/haleem_perfume.png', badge: 'NEW' },
+            { id: 'f1', name: 'Royal Rose — Eau de parfum', desc: 'Black currants and majestic Indian roses — the most iconic Haleem fragrance.', size: '75ml', price: 16500, img: '/user_perfume_2.png' },
+            { id: 'f2', name: 'Fig Grove — Eau de parfum', desc: 'An ancient Indian fig tree in full bloom — from root to leaf.', size: '75ml', price: 15800, img: '/user_perfume_1.png', badge: 'NEW' },
             { id: 'f3', name: 'Monsoon Bloom — Eau de parfum', desc: 'A coastal white tuberose blooming in the monsoon rains.', size: '75ml', price: 15200, img: '/haleem_perfume.png' },
             { id: 'f4', name: 'Mysore Woods — Eau de parfum', desc: 'Sandalwood, cypress and cedar from the forests of India.', size: '75ml', price: 15800, img: '/haleem_perfume.png', badge: 'BEST-SELLER', outlineBadge: true }
         ],

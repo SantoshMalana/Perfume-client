@@ -1,0 +1,225 @@
+/* ─── DRAWERS OVERLAY & STYLES ─────────────────────────── */
+
+.drawer-overlay {
+    position: fixed;
+    inset: 0;
+    background: rgba(0, 0, 0, 0.5);
+    backdrop-filter: blur(4px);
+    z-index: 1000;
+    opacity: 0;
+    pointer-events: none;
+    transition: opacity 0.4s ease;
+}
+
+.drawer-overlay.open {
+    opacity: 1;
+    pointer-events: auto;
+}
+
+/* ─── CART DRAWER ─────────────────────────── */
+
+.cart-drawer {
+    position: fixed;
+    top: 0;
+    right: 0;
+    width: 100%;
+    max-width: 420px;
+    height: 100vh;
+    background: var(--w);
+    z-index: 1001;
+    transform: translateX(100%);
+    transition: transform 0.4s ease;
+    display: flex;
+    flex-direction: column;
+    box-shadow: -4px 0 24px rgba(0, 0, 0, 0.1);
+}
+
+.cart-drawer.open {
+    transform: translateX(0);
+}
+
+.cart-header {
+    display: flex;
+    justify-content: space-between;
+    align-items: center;
+    padding: 24px;
+    border-bottom: 1px solid var(--bd);
+}
+
+.cart-header h2 {
+    font-family: var(--S);
+    font-size: 24px;
+    font-weight: 400;
+    color: var(--k);
+}
+
+.cart-header button {
+    font-size: 20px;
+    background: none;
+    border: none;
+    cursor: pointer;
+    color: var(--mu);
+}
+
+.cart-items {
+    flex: 1;
+    overflow-y: auto;
+    padding: 24px;
+}
+
+.empty-cart {
+    text-align: center;
+    color: var(--mu);
+    font-size: 14px;
+    margin-top: 40px;
+}
+
+.cart-item {
+    display: flex;
+    align-items: center;
+    gap: 16px;
+    margin-bottom: 24px;
+    padding-bottom: 24px;
+    border-bottom: 1px solid var(--lt);
+}
+
+.cart-item img {
+    width: 80px;
+    height: 100px;
+    object-fit: cover;
+    background: var(--lt);
+}
+
+.cart-item-details {
+    flex: 1;
+}
+
+.cart-item-details h4 {
+    font-family: var(--S);
+    font-size: 16px;
+    font-weight: 400;
+    color: var(--k);
+    margin-bottom: 4px;
+}
+
+.cart-item-details p {
+    font-size: 12px;
+    color: var(--mu);
+    margin-bottom: 8px;
+}
+
+.cart-item-details .price {
+    font-size: 14px;
+    color: var(--tx);
+    font-weight: 400;
+}
+
+.remove-btn {
+    font-size: 10px;
+    text-transform: uppercase;
+    letter-spacing: 1px;
+    color: var(--mu);
+    text-decoration: underline;
+}
+
+.cart-footer {
+    padding: 24px;
+    border-top: 1px solid var(--bd);
+    background: var(--cr);
+}
+
+.cart-total {
+    display: flex;
+    justify-content: space-between;
+    font-size: 16px;
+    font-weight: 400;
+    color: var(--k);
+    margin-bottom: 16px;
+}
+
+.checkout-btn {
+    background: var(--k);
+    color: #fff;
+}
+
+/* ─── MOBILE MENU ─────────────────────────── */
+
+.mobile-menu {
+    position: fixed;
+    top: 0;
+    left: 0;
+    width: 100%;
+    max-width: 320px;
+    height: 100vh;
+    background: var(--w);
+    z-index: 1001;
+    transform: translateX(-100%);
+    transition: transform 0.4s ease;
+    display: flex;
+    flex-direction: column;
+}
+
+.mobile-menu.open {
+    transform: translateX(0);
+}
+
+.menu-header {
+    display: flex;
+    justify-content: space-between;
+    align-items: center;
+    padding: 24px;
+    border-bottom: 1px solid var(--bd);
+}
+
+.menu-header button {
+    font-size: 20px;
+    background: none;
+    border: none;
+    cursor: pointer;
+    color: var(--mu);
+}
+
+.mobile-nav {
+    padding: 24px;
+    display: flex;
+    flex-direction: column;
+    gap: 20px;
+}
+
+.mobile-nav a {
+    font-size: 18px;
+    color: var(--k);
+    text-transform: uppercase;
+    letter-spacing: 2px;
+    font-family: var(--S);
+}
+
+.mobile-nav-bottom {
+    margin-top: 40px;
+    padding-top: 24px;
+    border-top: 1px solid var(--lt);
+    display: flex;
+    flex-direction: column;
+    gap: 16px;
+}
+
+.mobile-nav-bottom a {
+    font-size: 12px;
+    font-family: var(--N);
+    color: var(--mu);
+}
+
+/* Base states for Header icons handling */
+.mobile-menu-btn {
+    display: none;
+}
+
+@media(max-width: 860px) {
+    .desktop-nav {
+        display: none;
+    }
+
+    .mobile-menu-btn {
+        display: flex;
+    }
+}
